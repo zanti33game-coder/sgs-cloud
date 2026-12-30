@@ -1,0 +1,22 @@
+{
+  "name": "sgs-cloud",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Sistema de Gestión de Seguros — Google Cloud (Cloud Run + Cloud SQL + Firebase Hosting)",
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev:api": "npm run dev -w apps/api",
+    "dev:panel": "npm run dev -w apps/panel",
+    "build": "npm run build -w apps/api && npm run build -w apps/panel",
+    "typecheck": "npm run typecheck -w apps/api",
+    "db:migrate": "npm run migrate -w apps/api",
+    "db:seed": "npm run seed -w apps/api",
+    "seed:demo": "npm run seed:demo -w apps/api",
+    "start:api": "node apps/api/dist/index.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

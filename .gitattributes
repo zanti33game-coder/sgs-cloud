@@ -1,0 +1,19 @@
+# Normalizar fin de línea en texto
+* text=auto eol=lf
+
+# Binarios — nunca tratar como texto
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.pdf binary
+*.woff binary
+*.woff2 binary
+
+# Shell scripts siempre LF (corren en Linux/Docker)
+*.sh text eol=lf
+
+# Windows batch siempre CRLF
+*.bat text eol=crlf
+*.cmd text eol=crlf
